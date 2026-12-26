@@ -1,6 +1,12 @@
+![Rohan Arabatti](banner.svg)
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/rohan-arabatti/"><img src="https://img.shields.io/badge/LinkedIn-rohan--arabatti-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
+
 # Hi, I'm Rohan Arabatti 👋
 
-**Analytics Engineer & Power BI Developer** based in Canada. I turn raw data into clean star-schema models and interactive Power BI reports that answer real business questions.
+**Senior Power BI Developer & Fabric Analytics Engineer** based in Canada. I turn raw data into clean star-schema models and interactive Power BI reports that answer real business questions.
 
 **Microsoft Certified:** [Fabric Analytics Engineer Associate (DP-600)](https://learn.microsoft.com/en-us/users/rohanarabatti-2964/credentials/1301d842069386f0) · [Power BI Data Analyst Associate (PL-300)](https://learn.microsoft.com/en-us/users/rohanarabatti-2964/credentials/4b1b55456653203c)
 
