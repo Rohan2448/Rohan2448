@@ -1,0 +1,25 @@
+# Hi, I'm Rohan Arabatti 👋
+
+**Analytics Engineer & Power BI Developer** based in Canada. I turn raw data into clean star-schema models and interactive Power BI reports that answer real business questions.
+
+🏅 **Microsoft Certified:** Fabric Analytics Engineer Associate (DP-600) · Power BI Data Analyst Associate (PL-300)
+
+🛠️ **Skills:** Power BI · DAX · Power Query · Data Modelling · SQL · Microsoft Fabric
+
+💼 **Domain knowledge:** Supply Chain · Logistics · Healthcare
+
+## 📊 Power BI Portfolio
+
+Each project includes a live interactive report, a video walkthrough, the data model and the DAX measures.
+
+| Project | What it explores |
+|---|---|
+| [Analysis of Unicorn Companies (as of April 2022)](https://github.com/Rohan2448/power-bi-unicorn-companies-analysis) | 1,074 unicorns by valuation, funding, industry, location and time to $1Bn |
+| [Analysis of Space Missions (1957–2022)](https://github.com/Rohan2448/power-bi-space-missions-analysis) | 4,630 space missions by year, country, company, rocket and success rate |
+| [Analysis of Risk Factors for Stroke (CDC Survey 2020)](https://github.com/Rohan2448/power-bi-stroke-risk-factors-analysis) | Stroke prevalence among 319,795 US adults by age, diabetes, BMI and ethnic group |
+| [Analysis of Nobel Prizes (1901–2019)](https://github.com/Rohan2448/power-bi-nobel-prizes-analysis) | 923 Nobel Prize awards by category, gender, age, birth country and university |
+| [Analysis of Olympic Games (1896–2016)](https://github.com/Rohan2448/power-bi-olympic-games-analysis) | 135K Olympic athletes by sport, country, gender and medals |
+
+## 📫 Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/rohan-arabatti/)
