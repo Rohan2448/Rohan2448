@@ -19,7 +19,3 @@ Each project includes a live interactive report, a video walkthrough, the data m
 | 3 | [Analysis of Risk Factors for Stroke (CDC Survey 2020)](https://github.com/Rohan2448/power-bi-stroke-risk-factors-analysis) | Stroke prevalence among 319,795 US adults by age, diabetes, BMI and ethnic group |
 | 4 | [Analysis of Nobel Prizes (1901–2019)](https://github.com/Rohan2448/power-bi-nobel-prizes-analysis) | 923 Nobel Prize awards by category, gender, age, birth country and university |
 | 5 | [Analysis of Olympic Games (1896–2016)](https://github.com/Rohan2448/power-bi-olympic-games-analysis) | 135K Olympic athletes by sport, country, gender and medals |
-
-## Connect with me
-
-[LinkedIn](https://www.linkedin.com/in/rohan-arabatti/)
