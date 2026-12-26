@@ -2,9 +2,9 @@
 
 **Analytics Engineer & Power BI Developer** based in Canada. I turn raw data into clean star-schema models and interactive Power BI reports that answer real business questions.
 
-**Microsoft Certified:** Fabric Analytics Engineer Associate (DP-600) · Power BI Data Analyst Associate (PL-300)
+**Microsoft Certified:** [Fabric Analytics Engineer Associate (DP-600)](https://learn.microsoft.com/en-us/users/rohanarabatti-2964/credentials/1301d842069386f0) · [Power BI Data Analyst Associate (PL-300)](https://learn.microsoft.com/en-us/users/rohanarabatti-2964/credentials/4b1b55456653203c)
 
-**Skills:** Power BI · DAX · Power Query · Data Modelling · SQL · Microsoft Fabric
+**Skills:** Power BI · DAX · Power Query · Data Modelling · SQL · Microsoft Fabric · Microsoft Azure · Snowflake
 
 **Domain knowledge:** Supply Chain · Logistics · Healthcare
 
