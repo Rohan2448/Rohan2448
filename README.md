@@ -2,11 +2,11 @@
 
 **Analytics Engineer & Power BI Developer** based in Canada. I turn raw data into clean star-schema models and interactive Power BI reports that answer real business questions.
 
-🏅 **Microsoft Certified:** Fabric Analytics Engineer Associate (DP-600) · Power BI Data Analyst Associate (PL-300)
+**Microsoft Certified:** Fabric Analytics Engineer Associate (DP-600) · Power BI Data Analyst Associate (PL-300)
 
-🛠️ **Skills:** Power BI · DAX · Power Query · Data Modelling · SQL · Microsoft Fabric
+**Skills:** Power BI · DAX · Power Query · Data Modelling · SQL · Microsoft Fabric
 
-💼 **Domain knowledge:** Supply Chain · Logistics · Healthcare
+**Domain knowledge:** Supply Chain · Logistics · Healthcare
 
 ## 📊 Power BI Portfolio
 
